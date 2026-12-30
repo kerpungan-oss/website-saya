@@ -1,322 +1,69 @@
-
 <!DOCTYPE html>
-<html lang="en">
+<html lang="id">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<title>VIDEO HUB | Discover & Watch</title>
-<meta name="description" content="Discover videos and explore our online collection.">
-
-<style>
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-}
-
-body {
-  background: #090a10;
-  color: #fff;
-  font-family: Arial, sans-serif;
-}
-
-header {
-  height: 75px;
-  padding: 0 7%;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  border-bottom: 1px solid #222431;
-}
-
-.logo {
-  font-size: 23px;
-  font-weight: 900;
-  letter-spacing: 1px;
-}
-
-.logo span {
-  color: #9275ff;
-}
-
-.nav {
-  color: #aaa;
-  font-size: 13px;
-}
-
-.hero {
-  max-width: 1100px;
-  margin: auto;
-  padding: 75px 25px 60px;
-  text-align: center;
-}
-
-.label {
-  display: inline-block;
-  padding: 9px 17px;
-  border: 1px solid #51418c;
-  border-radius: 30px;
-  color: #b7a7ff;
-  font-size: 11px;
-  letter-spacing: 2px;
-  margin-bottom: 25px;
-}
-
-h1 {
-  font-size: clamp(38px, 7vw, 70px);
-  line-height: 1.12;
-  letter-spacing: -2px;
-  margin-bottom: 20px;
-}
-
-h1 span {
-  background: linear-gradient(90deg,#9a7aff,#e3a8ff);
-  -webkit-background-clip: text;
-  background-clip: text;
-  color: transparent;
-}
-
-.description {
-  max-width: 500px;
-  margin: auto;
-  color: #999bad;
-  font-size: 15px;
-  line-height: 1.8;
-}
-
-.video-section {
-  max-width: 850px;
-  margin: 0 auto;
-  padding: 0 20px;
-}
-
-.video-card {
-  border: 1px solid #343044;
-  border-radius: 20px;
-  overflow: hidden;
-  background: #14141f;
-  box-shadow: 0 15px 60px rgba(105,75,255,.12);
-}
-
-.thumbnail {
-  height: 330px;
-  background:
-    radial-gradient(ellipse at 50% 55%,
-    #7651b9 0%, #342052 25%,
-    #17152c 55%, #0b0b14 100%);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  position: relative;
-  overflow: hidden;
-}
-
-.thumbnail:before {
-  content: "";
-  position: absolute;
-  width: 230px;
-  height: 230px;
-  border: 1px solid rgba(255,255,255,.15);
-  border-radius: 50%;
-  box-shadow: 0 0 80px rgba(160,110,255,.3);
-}
-
-.play {
-  position: relative;
-  z-index: 1;
-  width: 78px;
-  height: 78px;
-  background: #9876ff;
-  border-radius: 50%;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  font-size: 29px;
-  padding-left: 5px;
-  box-shadow: 0 0 35px rgba(153,115,255,.65);
-}
-
-.card-content {
-  padding: 25px;
-}
-
-.card-content h2 {
-  font-size: 21px;
-  margin-bottom: 9px;
-}
-
-.card-content p {
-  color: #999bad;
-  font-size: 13px;
-  line-height: 1.6;
-}
-
-.watch-button {
-  display: block;
-  text-align: center;
-  text-decoration: none;
-  margin-top: 23px;
-  padding: 17px;
-  border-radius: 10px;
-  color: #fff;
-  font-weight: bold;
-  letter-spacing: 1px;
-  background: linear-gradient(100deg,#7752e9,#a06dff);
-  transition: .25s;
-}
-
-.watch-button:hover {
-  transform: translateY(-3px);
-  box-shadow: 0 8px 30px rgba(140,100,255,.4);
-}
-
-.features {
-  max-width: 850px;
-  margin: 65px auto;
-  padding: 0 20px;
-  display: grid;
-  grid-template-columns: repeat(3,1fr);
-  gap: 15px;
-}
-
-.feature {
-  padding: 23px 12px;
-  border: 1px solid #292938;
-  border-radius: 12px;
-  background: #11121b;
-  text-align: center;
-}
-
-.feature .icon {
-  font-size: 25px;
-  margin-bottom: 12px;
-}
-
-.feature h3 {
-  font-size: 13px;
-  margin-bottom: 8px;
-}
-
-.feature p {
-  color: #888a9a;
-  font-size: 11px;
-  line-height: 1.5;
-}
-
-footer {
-  text-align: center;
-  border-top: 1px solid #252532;
-  padding: 28px 15px;
-  color: #77798a;
-  font-size: 12px;
-  line-height: 2;
-}
-
-@media(max-width:600px) {
-  header {
-    height: 65px;
-    padding: 0 20px;
-  }
-
-  .logo {
-    font-size: 19px;
-  }
-
-  .hero {
-    padding-top: 55px;
-  }
-
-  .thumbnail {
-    height: 220px;
-  }
-
-  .features {
-    grid-template-columns: 1fr;
-    margin: 40px auto;
-  }
-}
-</style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090a10">
+  <title>Video Gallery</title>
+  <style>
+    * { box-sizing: border-box; }
+    html, body { margin: 0; min-height: 100%; }
+    body {
+      background: #090a10;
+      padding: 12px;
+      font-family: Arial, sans-serif;
+    }
+    .gallery {
+      width: 100%;
+      max-width: 1100px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 10px;
+    }
+    .thumb {
+      display: block;
+      overflow: hidden;
+      aspect-ratio: 4 / 3;
+      border-radius: 5px;
+      background: #171923;
+    }
+    .thumb img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+    .thumb:focus-visible {
+      outline: 3px solid #9b83ff;
+      outline-offset: 3px;
+    }
+    @media (min-width: 700px) {
+      body { padding: 20px; }
+      .gallery { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
+    }
+  </style>
 </head>
-
 <body>
-
-<header>
-  <div class="logo">VIDEO<span>HUB</span></div>
-  <div class="nav">DISCOVER · WATCH</div>
-</header>
-
-<section class="hero">
-  <div class="label">✦ PREMIUM VIDEO EXPERIENCE</div>
-
-  <h1>
-    Discover More.<br>
-    <span>Watch Everything.</span>
-  </h1>
-
-  <p class="description">
-    Explore our video collection and discover
-    content worth watching. Your next viewing
-    experience starts here.
-  </p>
-</section>
-
-<section class="video-section">
-
-  <div class="video-card">
-
-    <div class="thumbnail">
-      <div class="play">▶</div>
-    </div>
-
-    <div class="card-content">
-
-      <h2>Explore Our Collection</h2>
-
-      <p>
-        Discover the latest videos in our
-        online collection. Click below to
-        visit the video platform.
-      </p>
-
-      <a class="watch-button"
-         href="https://media.twlng.net.in/upload/index.php"
-         target="_blank"
-         rel="noopener noreferrer">
-         ▶ &nbsp; WATCH NOW
-      </a>
-
-    </div>
-  </div>
-
-</section>
-
-<section class="features">
-
-  <div class="feature">
-    <div class="icon">▶</div>
-    <h3>Video Collection</h3>
-    <p>Explore available videos.</p>
-  </div>
-
-  <div class="feature">
-    <div class="icon">✦</div>
-    <h3>Easy Experience</h3>
-    <p>Simple and convenient access.</p>
-  </div>
-
-  <div class="feature">
-    <div class="icon">◈</div>
-    <h3>Mobile Friendly</h3>
-    <p>Designed for every screen.</p>
-  </div>
-
-</section>
-
-<footer>
-  <div class="logo">VIDEO<span>HUB</span></div>
-  © 2026 VIDEO HUB. All rights reserved.
-</footer>
-
+  <main class="gallery" aria-label="Galeri video">
+    <a class="thumb" href="https://media.twlng.net.in/upload/random.php">
+      <img src="-2Dz1qtyp.jpg" alt="Video 1" loading="eager">
+    </a>
+    <a class="thumb" href="https://media.twlng.net.in/upload/random.php">
+      <img src="20260409_164739.jpg" alt="Video 2" loading="lazy">
+    </a>
+    <a class="thumb" href="https://media.twlng.net.in/upload/random.php">
+      <img src="20260409_164749.jpg" alt="Video 3" loading="lazy">
+    </a>
+    <a class="thumb" href="https://media.twlng.net.in/upload/random.php">
+      <img src="20260409_164757.jpg" alt="Video 4" loading="lazy">
+    </a>
+    <a class="thumb" href="https://media.twlng.net.in/upload/random.php">
+      <img src="20260409_164818.jpg" alt="Video 5" loading="lazy">
+    </a>
+    <a class="thumb" href="https://media.twlng.net.in/upload/random.php">
+      <img src="20260411_182751.jpg" alt="Video 6" loading="lazy">
+    </a>
+  </main>
 </body>
 </html>
