@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#090a10">
+<title>Video Preview 2</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;background:#090a10;color:#fff;font-family:Arial,sans-serif;display:grid;place-items:center;padding:18px}
+main{width:min(100%,760px)}
+.preview{position:relative;display:block;border-radius:12px;overflow:hidden;background:#171923;line-height:0}
+.preview img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover}
+.play{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:76px;height:76px;border-radius:50%;background:rgba(130,94,255,.95);display:grid;place-items:center;box-shadow:0 0 35px rgba(130,94,255,.5)}
+.play svg{width:30px;height:30px;fill:white;margin-left:5px}
+.preview:focus-visible{outline:3px solid #b8a5ff;outline-offset:4px}
+</style>
+</head>
+<body>
+<main>
+<a class="preview" href="https://media.twlng.net.in/upload/random.php" aria-label="Putar video acak">
+<img src="../1.jpg" alt="Preview video">
+<span class="play" aria-hidden="true">
+<svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+</span>
+</a>
+</main>
+</body>
+</html>
